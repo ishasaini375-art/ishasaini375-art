@@ -1,16 +1,22 @@
-# Hi, I'm Ishu Saini 👋
+## 📊 Project 1: Startup Funding Analysis Dashboard
 
-## About Me
-I am a B.Sc. Agriculture graduate and an aspiring Data Analyst.
+**Tool Used:** Power BI
 
-I am learning and practising:
-- Microsoft Excel
+**Project Objective:**  
+To analyze startup funding data and understand funding patterns, industries, and startup performance.
+
+**Key Analysis:**
+- Total Funding Analysis
+- Average Funding
+- Top Funded Industries
+- Startup Performance
+- Funding Trends
+
+**Skills Practiced:**
+- Data Analysis
+- Data Visualization
 - Power BI
-- Python
-- Data Analytics
+- DAX
 
-## My Goal
-To build practical data analytics projects and grow as a Data Analyst.
-
-## Projects
-Coming Soon!
+**Project File:**  
+Startup Funding Power BI Dashboard (.pbix)
