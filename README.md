@@ -20,3 +20,6 @@ To analyze startup funding data and understand funding patterns, industries, and
 
 **Project File:**  
 Startup Funding Power BI Dashboard (.pbix)
+## Dashboard Preview
+
+![Startup Funding Dashboard](startup-funding-dashboard.png)
